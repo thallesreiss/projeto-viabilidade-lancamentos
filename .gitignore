@@ -1,0 +1,21 @@
+# Ambientes Virtuais
+venv/
+env/
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Dados (NUNCA suba arquivos grandes para o Git)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.json
+
+# OS files
+.DS_Store

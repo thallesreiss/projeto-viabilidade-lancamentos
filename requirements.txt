@@ -1,0 +1,16 @@
+# Web Scraping
+playwright
+beautifulsoup4
+
+# Manipulação de Dados e Engenharia
+pandas
+geopy
+
+# Modelagem e Machine Learning
+scikit-learn
+xgboost
+
+# Ambiente e Utilidades
+jupyterlab
+python-dotenv
+tqdm
