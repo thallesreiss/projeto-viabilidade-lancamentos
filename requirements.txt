@@ -5,6 +5,7 @@ beautifulsoup4
 # Manipulação de Dados e Engenharia
 pandas
 geopy
+pyarrow
 
 # Modelagem e Machine Learning
 scikit-learn
@@ -14,3 +15,6 @@ xgboost
 jupyterlab
 python-dotenv
 tqdm
+
+matplotlib
+seaborn
